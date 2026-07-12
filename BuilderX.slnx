@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/samples/" />
+  <Folder Name="/src/">
+    <Project Path="src/BuilderX.Abstractions/BuilderX.Abstractions.csproj" Id="2f0e920c-9b06-44e2-99c7-99917a209cca" />
+    <Project Path="src/BuilderX.CLI/BuilderX.CLI.csproj" Id="26a9315a-f28d-4211-9d3a-557bf69fccd0" />
+    <Project Path="src/BuilderX.Common/BuilderX.Common.csproj" Id="56c1cfdd-dc32-4062-81f0-7dbf503dda7a" />
+    <Project Path="src/BuilderX.Core/BuilderX.Core.csproj" Id="2db95481-dff9-41fb-86eb-e96657bdc064" />
+    <Project Path="src/BuilderX.Generators/BuilderX.Generators.csproj" Id="577147ae-1be9-48e6-a8f8-dd15760bafb6" />
+    <Project Path="src/BuilderX.Templates/BuilderX.Templates.csproj" Id="aa6811e0-3314-41c5-9fb5-573aa6934843" />
+    <Project Path="src/BuilderX/BuilderX.csproj" Id="90ddb752-48e8-4ee6-b2a3-caa36db4f413">
+      <Deploy />
+    </Project>
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
